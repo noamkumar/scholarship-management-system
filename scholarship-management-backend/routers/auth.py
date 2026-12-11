@@ -68,7 +68,7 @@ def register(
     role = "user"
 
     # Make noamkumar admin
-    if user.username == "noamkumar":
+    if user.username == "noam":
         role = "admin"
 
     new_user = User(
